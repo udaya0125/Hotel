@@ -1,0 +1,39 @@
+[
+  {
+    "icon": 
+        "Bed"
+    ,
+    "title": "Luxury Rooms",
+    "description": "Enjoy your stay in our spacious, elegantly furnished rooms with panoramic city views and premium amenities."
+  },
+  {
+    "icon": "CheckCheck",
+    "title": "24/7 Concierge",
+    "description": "Our friendly staff is available around the clock to assist with all your needs, from reservations to recommendations."
+  },
+  {
+    "icon": "Utensils",
+    "title": "Restaurant & Bar",
+    "description": "Experience fine dining or relax at the bar with a wide selection of international dishes and signature cocktails."
+  },
+  {
+    "icon": "Bubbles",
+    "title": "Wellness Spa",
+    "description": "Relax and rejuvenate with our full range of spa treatments, sauna, and fitness center facilities."
+  },
+  {
+    "icon": "Wifi",
+    "title": "Free Wi-Fi",
+    "description": "Stay connected with complimentary high-speed internet access throughout the hotel."
+  },
+  {
+    "icon": "Dumbbell",
+    "title": "GYM",
+    "description": "Maintain your fitness routine with our well-equipped gym facilities and personal training services."
+  },
+  {
+    "icon": "Trees",
+    "title": "Forest Aromatherapy",
+    "description": "Immerse yourself in the calming scents and serene ambiance of our forest aromatherapy sessions."
+  }
+]

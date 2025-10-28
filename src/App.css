@@ -1,0 +1,26 @@
+@import "tailwindcss";
+body{
+  background-color: #ffffff;
+  
+}
+h1,h2,h3,span,button{
+   font-family: "Cormorant Garamond", serif;
+
+}
+p,a,label{
+  font-family: "Lato", sans-serif;
+}
+
+.react-date-picker {
+  width: 100%;
+}
+.react-date-picker__wrapper {
+  border: none !important;
+}
+.react-date-picker__inputGroup {
+  padding: 0;
+}
+.react-date-picker__inputGroup__input {
+  color: #000;
+  font-size: 1.5rem;
+}

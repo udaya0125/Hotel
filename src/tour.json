@@ -1,0 +1,1901 @@
+[
+  {
+    "id": 1,
+    "name": "Bhutan Cultural Expedition",
+    "slug": "bhutan-cultural-expedition",
+    "price": "$1,200",
+    "duration": "5 Days / 4 Nights",
+    "day":5,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1566438480900-0609be27a4be",
+      "https://images.unsplash.com/photo-1582481725274-d6c8b17cdc92",
+      "https://images.unsplash.com/photo-1566552881560-0be862a7c1e9",
+      "https://images.unsplash.com/photo-1579033462043-0f11a7862f7d",
+      "https://images.unsplash.com/photo-1579033461380-d7f3d42450e5"
+    ],
+    "highlights": [
+      "Tiger's Nest Monastery",
+      "Traditional Bhutanese meals",
+      "Cultural performances",
+      "All entry permits included"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Paro",
+        "description": "Arrive in Paro and transfer to your hotel. After settling in, enjoy a welcome dinner featuring traditional Bhutanese cuisine and cultural performances."
+      },
+      {
+        "day": 2,
+        "title": "Tiger's Nest Monastery Hike",
+        "description": "Hike to the iconic Tiger's Nest Monastery perched on a cliffside. The moderate 4-5 hour roundtrip hike offers stunning views of the Paro Valley."
+      },
+      {
+        "day": 3,
+        "title": "Thimphu Exploration",
+        "description": "Visit the capital city Thimphu, exploring its markets, dzongs (fortresses), and traditional arts schools. Experience Bhutanese culture firsthand."
+      },
+      {
+        "day": 4,
+        "title": "Punakha Valley",
+        "description": "Travel to Punakha through beautiful valleys, visit the majestic Punakha Dzong at the confluence of two rivers, and enjoy a traditional hot stone bath."
+      },
+      {
+        "day": 5,
+        "title": "Departure",
+        "description": "Transfer to Paro International Airport for your departure, taking with you memories of Bhutan's mystical landscapes and rich culture."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring sunscreen, hats, sunglasses, comfortable clothes and hiking or tennis shoes.",
+      "Not recommended for travelers with back problems",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated, under request by a multi-lingual guide",
+      "A moderate amount of walking is involved at both attractions.",
+      "Waiver will need to be signed attesting to good health conditions"
+    ],
+    "overview": "Experience the mystical kingdom of Bhutan with this immersive cultural tour. Visit the iconic Tiger's Nest Monastery perched on a cliffside, enjoy traditional Bhutanese cuisine, and witness colorful cultural performances. With a maximum of 13 people, this small-group tour offers an intimate experience of Bhutan's rich heritage and stunning landscapes.",
+    "whats_included": [
+      "All entry permits and fees",
+      "English-speaking guide",
+      "Traditional Bhutanese meals",
+      "Hotel accommodations",
+      "All ground transportation",
+      "Cultural performance fees",
+      "Bottled water and snacks"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Tibet Everest Base Camp",
+    "slug": "tibet-everest-base-camp",
+    "price": "$1,800",
+    "duration": "8 Days / 7 Nights",
+    "day":7,
+    "difficulty": "Challenging",
+    "images": [
+      "https://images.unsplash.com/photo-1513415277900-a62401e19be4",
+      "https://images.unsplash.com/photo-1508804185872-d7badad00f7d",
+      "https://images.unsplash.com/photo-1528181304800-259b08848526",
+      "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5",
+      "https://images.unsplash.com/photo-1513415277900-a62401e19be4"
+    ],
+    "highlights": [
+      "North face of Everest",
+      "Potala Palace tour",
+      "Tibetan Buddhist monasteries",
+      "All necessary permits"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Lhasa",
+        "description": "Arrive in Lhasa and acclimate to the high altitude. Rest and explore the city at a leisurely pace."
+      },
+      {
+        "day": 2,
+        "title": "Lhasa Sightseeing",
+        "description": "Visit the Potala Palace, Jokhang Temple, and Barkhor Street to immerse yourself in Tibetan culture."
+      },
+      {
+        "day": 3,
+        "title": "Monastery Visits",
+        "description": "Explore Drepung and Sera Monasteries, witnessing monk debates and learning about Tibetan Buddhism."
+      },
+      {
+        "day": 4,
+        "title": "Journey to Shigatse",
+        "description": "Travel to Shigatse, stopping at Yamdrok Lake and Karola Glacier along the way."
+      },
+      {
+        "day": 5,
+        "title": "Tingri and Everest Preparation",
+        "description": "Continue to Tingri, preparing for the Everest Base Camp visit with altitude acclimatization."
+      },
+      {
+        "day": 6,
+        "title": "Everest Base Camp",
+        "description": "Reach Rongbuk Monastery and Everest Base Camp, enjoying breathtaking views of the north face of Everest."
+      },
+      {
+        "day": 7,
+        "title": "Return to Shigatse",
+        "description": "Begin the return journey, stopping at traditional Tibetan villages along the way."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you unforgettable memories of the Himalayas."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring warm clothing, sunscreen, hats, sunglasses, and hiking boots.",
+      "Not recommended for travelers with altitude sickness or heart problems",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated by a multi-lingual guide",
+      "A significant amount of walking at high altitude is involved",
+      "Waiver will need to be signed attesting to good health conditions"
+    ],
+    "overview": "Journey to the roof of the world on this unforgettable Tibet Everest Base Camp adventure. With a maximum of 13 people, this small-group tour takes you to the north face of Everest, through ancient Tibetan monasteries, and to the magnificent Potala Palace. Experience Tibetan Buddhist culture while enjoying breathtaking Himalayan views.",
+    "whats_included": [
+      "All necessary permits and fees",
+      "English-speaking guide",
+      "Hotel accommodations",
+      "All ground transportation",
+      "Bottled water and snacks",
+      "Entrance fees to all attractions",
+      "Oxygen tanks for high altitude"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Indian Golden Triangle",
+    "slug": "indian-golden-triangle",
+    "price": "$950",
+    "day":2,
+    "duration": "6 Days / 5 Nights",
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da",
+      "https://images.unsplash.com/photo-1587474260584-136574528ed5",
+      "https://images.unsplash.com/photo-1524303204177-6af1f5b8afef",
+      "https://images.unsplash.com/photo-1565953522043-baea26b83b7e",
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da"
+    ],
+    "highlights": [
+      "Delhi-Agra-Jaipur circuit",
+      "Taj Mahal visit",
+      "5-star accommodation",
+      "Private AC transport"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Delhi",
+        "description": "Arrive in Delhi and explore the capital's highlights including India Gate, Qutub Minar, and Humayun's Tomb."
+      },
+      {
+        "day": 2,
+        "title": "Delhi to Agra",
+        "description": "Travel to Agra, visiting Fatehpur Sikri en route. In the afternoon, see the majestic Agra Fort."
+      },
+      {
+        "day": 3,
+        "title": "Taj Mahal at Sunrise",
+        "description": "Experience the magical Taj Mahal at sunrise, then visit local marble inlay workshops before driving to Jaipur."
+      },
+      {
+        "day": 4,
+        "title": "Jaipur Exploration",
+        "description": "Explore Jaipur's Amber Fort, City Palace, Jantar Mantar, and Hawa Mahal (Palace of Winds)."
+      },
+      {
+        "day": 5,
+        "title": "Jaipur to Delhi",
+        "description": "Visit Jaipur's local markets before returning to Delhi for a farewell dinner."
+      },
+      {
+        "day": 6,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you memories of India's rich cultural heritage."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring sunscreen, hats, sunglasses, comfortable clothes and walking shoes.",
+      "Not recommended for travelers with mobility issues",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated by a multi-lingual guide",
+      "A moderate amount of walking is involved at attractions.",
+      "Dress modestly when visiting religious sites"
+    ],
+    "overview": "Discover India's most iconic sights on this Golden Triangle tour covering Delhi, Agra, and Jaipur. With a maximum of 13 people, this small-group tour offers an intimate experience of India's rich history and culture, including sunrise at the Taj Mahal, the Pink City of Jaipur, and Delhi's bustling markets. Enjoy 5-star accommodations and private AC transport throughout your journey.",
+    "whats_included": [
+      "5-star hotel accommodations",
+      "Private AC transportation",
+      "English-speaking guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Bottled water",
+      "Two lunches at select restaurants"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Thai Island Hopping",
+    "slug": "thai-island-hopping",
+    "price": "$1,500",
+    "duration": "7 Days / 6 Nights",
+    "day":3,
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a",
+      "https://images.unsplash.com/photo-1527631746610-bca00a040d60",
+      "https://images.unsplash.com/photo-1523482580672-f109ba8cb9be",
+      "https://images.unsplash.com/photo-1530521954074-e64f6810b32d",
+      "https://images.unsplash.com/photo-1552465011-b4e21bf6e79a"
+    ],
+    "highlights": [
+      "Phi Phi Islands",
+      "James Bond Island",
+      "Luxury speedboat transfers",
+      "Beachfront resorts"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Phuket",
+        "description": "Arrive in Phuket and transfer to your beachfront resort. Enjoy a welcome dinner and orientation."
+      },
+      {
+        "day": 2,
+        "title": "Phi Phi Islands",
+        "description": "Speedboat tour to the famous Phi Phi Islands, including Maya Bay, Monkey Beach, and snorkeling spots."
+      },
+      {
+        "day": 3,
+        "title": "James Bond Island",
+        "description": "Visit Phang Nga Bay and James Bond Island, exploring sea caves by canoe and enjoying lunch on a floating village."
+      },
+      {
+        "day": 4,
+        "title": "Free Day",
+        "description": "Relax at your resort or explore Phuket's beaches, markets, and cultural sites at your leisure."
+      },
+      {
+        "day": 5,
+        "title": "Coral Island",
+        "description": "Snorkeling and beach day at Coral Island, with opportunities for water sports and relaxation."
+      },
+      {
+        "day": 6,
+        "title": "Old Phuket Town",
+        "description": "Explore Phuket's cultural heritage in Old Phuket Town, visiting temples, museums, and colorful Sino-Portuguese buildings."
+      },
+      {
+        "day": 7,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you memories of Thailand's stunning islands."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring swimwear, sunscreen, hats, sunglasses, and beach shoes.",
+      "Not recommended for non-swimmers",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated by a multi-lingual guide",
+      "Some walking on beaches and boat transfers required",
+      "Bring waterproof bags for electronics"
+    ],
+    "overview": "Experience Thailand's stunning islands on this luxury island-hopping adventure. With a maximum of 13 people, this small-group tour takes you to the famous Phi Phi Islands, James Bond Island, and other hidden gems. Travel in style with luxury speedboat transfers and stay at beachfront resorts. Snorkel in crystal-clear waters and relax on pristine beaches away from the crowds.",
+    "whats_included": [
+      "Beachfront resort accommodations",
+      "Luxury speedboat transfers",
+      "English-speaking guide",
+      "Snorkeling equipment",
+      "Daily breakfast",
+      "Some lunches",
+      "National park fees"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Japanese Heritage Trail",
+    "slug": "japanese-heritage-trail",
+    "price": "$2,100",
+    "duration": "10 Days / 9 Nights",
+    "day":7,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1492571350019-22de08371fd3",
+      "https://images.unsplash.com/photo-1491884662610-dfcd28f30cfb",
+      "https://images.unsplash.com/photo-1542051841857-5f90071e7989",
+      "https://images.unsplash.com/photo-1492571350019-22de08371fd3",
+      "https://images.unsplash.com/photo-1492571350019-22de08371fd3"
+    ],
+    "highlights": [
+      "Kyoto temples",
+      "Tokyo city tour",
+      "Bullet train experience",
+      "Traditional ryokan stay"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Tokyo",
+        "description": "Arrive in Tokyo and transfer to your hotel. Evening orientation walk in Shinjuku or Shibuya."
+      },
+      {
+        "day": 2,
+        "title": "Tokyo Exploration",
+        "description": "Full day exploring Tokyo's highlights including Asakusa, Meiji Shrine, and the bustling Shibuya Crossing."
+      },
+      {
+        "day": 3,
+        "title": "Bullet Train to Kyoto",
+        "description": "Take the famous Shinkansen bullet train to Kyoto. Afternoon visit to Fushimi Inari Shrine with its thousands of torii gates."
+      },
+      {
+        "day": 4,
+        "title": "Kyoto Temples",
+        "description": "Explore Kyoto's iconic temples including Kinkaku-ji (Golden Pavilion) and Ryoan-ji's Zen rock garden."
+      },
+      {
+        "day": 5,
+        "title": "Arashiyama District",
+        "description": "Visit the bamboo groves of Arashiyama and Tenryu-ji Temple. Optional rickshaw ride through the scenic district."
+      },
+      {
+        "day": 6,
+        "title": "Nara Day Trip",
+        "description": "Day trip to Nara to see Todai-ji Temple and its giant Buddha statue, and interact with friendly deer in Nara Park."
+      },
+      {
+        "day": 7,
+        "title": "Hiroshima & Miyajima",
+        "description": "Travel to Hiroshima to visit the Peace Memorial Park and Museum, then take a ferry to Miyajima Island."
+      },
+      {
+        "day": 8,
+        "title": "Traditional Ryokan Stay",
+        "description": "Experience a traditional Japanese ryokan (inn) with tatami mat rooms, kaiseki dinner, and onsen (hot spring) baths."
+      },
+      {
+        "day": 9,
+        "title": "Return to Tokyo",
+        "description": "Bullet train back to Tokyo for final shopping and sightseeing."
+      },
+      {
+        "day": 10,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you memories of Japan's rich cultural heritage."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring comfortable walking shoes and clothing suitable for temples.",
+      "Not recommended for travelers with mobility issues",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated by a multi-lingual guide",
+      "A moderate amount of walking is involved at temples and cities.",
+      "Remove shoes when entering temples and ryokans"
+    ],
+    "overview": "Immerse yourself in Japan's rich cultural heritage on this comprehensive tour from Tokyo to Kyoto. With a maximum of 13 people, this small-group tour offers an intimate experience of Japan's ancient temples, modern cities, and scenic countryside. Experience the famous bullet train, stay in a traditional ryokan, and explore both the futuristic and traditional sides of Japan.",
+    "whats_included": [
+      "Hotel and ryokan accommodations",
+      "Bullet train tickets",
+      "English-speaking guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Some traditional meals",
+      "Local transportation passes"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Egyptian Wonders",
+    "slug": "egyptian-wonders",
+    "price": "$1,750",
+    "duration": "9 Days / 8 Nights",
+    "day":10,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1503177119275-0aa32b3a9368",
+      "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0",
+      "https://images.unsplash.com/photo-1566438480900-0609be27a4be",
+      "https://images.unsplash.com/photo-1513415277900-a62401e19be4",
+      "https://images.unsplash.com/photo-1526779259212-939e64788e3c"
+    ],
+    "highlights": [
+      "Great Pyramids of Giza",
+      "Nile River cruise",
+      "Valley of the Kings",
+      "Luxor Temple"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Cairo",
+        "description": "Arrive in Cairo and transfer to your hotel. Evening orientation along the Nile Corniche."
+      },
+      {
+        "day": 2,
+        "title": "Giza Pyramids",
+        "description": "Visit the Great Pyramids of Giza and Sphinx, then explore the Egyptian Museum's treasures."
+      },
+      {
+        "day": 3,
+        "title": "Fly to Luxor",
+        "description": "Fly to Luxor and board your Nile cruise ship. Visit Karnak Temple and Luxor Temple."
+      },
+      {
+        "day": 4,
+        "title": "Valley of the Kings",
+        "description": "Explore the West Bank including Valley of the Kings, Temple of Hatshepsut, and Colossi of Memnon."
+      },
+      {
+        "day": 5,
+        "title": "Edfu & Kom Ombo",
+        "description": "Sail to Edfu to visit the Temple of Horus, then continue to Kom Ombo's unique double temple."
+      },
+      {
+        "day": 6,
+        "title": "Aswan Highlights",
+        "description": "Visit Aswan's High Dam, Philae Temple, and take a felucca ride around Elephantine Island."
+      },
+      {
+        "day": 7,
+        "title": "Abu Simbel",
+        "description": "Optional excursion to the magnificent Abu Simbel temples before flying back to Cairo."
+      },
+      {
+        "day": 8,
+        "title": "Islamic Cairo",
+        "description": "Explore Islamic Cairo including the Citadel, Mohammed Ali Mosque, and Khan el-Khalili bazaar."
+      },
+      {
+        "day": 9,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you memories of ancient wonders."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Don't forget to bring sunscreen, hats, sunglasses, comfortable walking shoes.",
+      "Not recommended for travelers with mobility issues",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "May be operated by a multi-lingual guide",
+      "Moderate walking involved at archaeological sites",
+      "Dress modestly when visiting religious sites"
+    ],
+    "overview": "Journey through ancient history on this Egyptian Wonders tour. With a maximum of 13 people, this small-group experience takes you to the Great Pyramids of Giza, the Valley of the Kings, and the magnificent temples of Luxor. Enjoy a Nile River cruise and explore the world's most famous ancient civilization with expert guides.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "Nile River cruise (3 nights)",
+      "English-speaking Egyptologist guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Some lunches",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Italian Renaissance Tour",
+    "slug": "italian-renaissance-tour",
+    "price": "$2,400",
+    "duration": "12 Days / 11 Nights",
+    "day":2,
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1534447677768-be436bb09401",
+      "https://images.unsplash.com/photo-1529260830199-42c24126f198",
+      "https://images.unsplash.com/photo-1507608616759-54f48f0af0ee",
+      "https://images.unsplash.com/photo-1483653364400-eedcfb9f1f88",
+      "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1"
+    ],
+    "highlights": [
+      "Florence art galleries",
+      "Venice canals",
+      "Roman Colosseum",
+      "Tuscan countryside"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Rome",
+        "description": "Arrive in Rome and transfer to your hotel. Evening walking tour of Piazza Navona and Trevi Fountain."
+      },
+      {
+        "day": 2,
+        "title": "Ancient Rome",
+        "description": "Visit the Colosseum, Roman Forum, and Palatine Hill with skip-the-line access."
+      },
+      {
+        "day": 3,
+        "title": "Vatican City",
+        "description": "Explore Vatican Museums, Sistine Chapel, and St. Peter's Basilica."
+      },
+      {
+        "day": 4,
+        "title": "Travel to Florence",
+        "description": "Train to Florence, afternoon visit to Accademia Gallery to see Michelangelo's David."
+      },
+      {
+        "day": 5,
+        "title": "Florence Highlights",
+        "description": "Visit Uffizi Gallery, Duomo complex, and enjoy panoramic views from Piazzale Michelangelo."
+      },
+      {
+        "day": 6,
+        "title": "Tuscan Countryside",
+        "description": "Day trip to Siena and San Gimignano with wine tasting at a Chianti vineyard."
+      },
+      {
+        "day": 7,
+        "title": "Pisa & Lucca",
+        "description": "Visit Pisa's Leaning Tower and explore the charming walled city of Lucca."
+      },
+      {
+        "day": 8,
+        "title": "Travel to Venice",
+        "description": "Train to Venice, afternoon gondola ride and exploration of St. Mark's Square."
+      },
+      {
+        "day": 9,
+        "title": "Venice Islands",
+        "description": "Boat trip to Murano (glass-blowing) and Burano (colorful houses)."
+      },
+      {
+        "day": 10,
+        "title": "Venice Exploration",
+        "description": "Visit Doge's Palace, Bridge of Sighs, and explore hidden canals."
+      },
+      {
+        "day": 11,
+        "title": "Return to Rome",
+        "description": "Train back to Rome for final shopping and sightseeing."
+      },
+      {
+        "day": 12,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure, taking with you memories of Italy's art and history."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Comfortable walking shoes recommended for cobblestone streets",
+      "Not wheelchair accessible",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "Multi-lingual guides available",
+      "Moderate amount of walking involved",
+      "Dress code for churches: shoulders and knees must be covered"
+    ],
+    "overview": "Experience the art, architecture, and culture of the Italian Renaissance on this comprehensive tour. With a maximum of 13 people, this small-group journey takes you from Rome's Colosseum to Florence's art galleries, through the Tuscan countryside, and to Venice's romantic canals. Enjoy skip-the-line access to major attractions and authentic Italian cuisine.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "High-speed train tickets",
+      "English-speaking guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Some authentic Italian meals",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Peruvian Adventure",
+    "slug": "peruvian-adventure",
+    "price": "$1,900",
+    "duration": "8 Days / 7 Nights",
+    "day":5,
+    "difficulty": "Challenging",
+    "images": [
+      "https://images.pexels.com/photos/19543650/pexels-photo-19543650.jpeg",
+      "https://images.pexels.com/photos/30272390/pexels-photo-30272390.jpeg",
+      "https://images.pexels.com/photos/18277105/pexels-photo-18277105.jpeg",
+      "https://images.pexels.com/photos/19182240/pexels-photo-19182240.jpeg",
+      "https://images.pexels.com/photos/32713028/pexels-photo-32713028.jpeg"
+    ],
+    "highlights": [
+      "Machu Picchu trek",
+      "Sacred Valley",
+      "Cusco city tour",
+      "Andean cultural experiences"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Lima",
+        "description": "Arrive in Lima and transfer to your hotel. Brief city orientation and welcome dinner."
+      },
+      {
+        "day": 2,
+        "title": "Fly to Cusco",
+        "description": "Fly to Cusco and acclimate to the altitude. Afternoon walking tour of Cusco's historic center."
+      },
+      {
+        "day": 3,
+        "title": "Sacred Valley",
+        "description": "Explore Pisac's market and ruins, then visit Ollantaytambo's impressive Inca fortress."
+      },
+      {
+        "day": 4,
+        "title": "Machu Picchu by Train",
+        "description": "Scenic train ride to Aguas Calientes, then guided tour of Machu Picchu's majestic ruins."
+      },
+      {
+        "day": 5,
+        "title": "Machu Picchu Sunrise",
+        "description": "Optional sunrise visit to Machu Picchu before returning to Cusco."
+      },
+      {
+        "day": 6,
+        "title": "Rainbow Mountain",
+        "description": "Full-day hike to Vinicunca (Rainbow Mountain) with stunning Andean landscapes."
+      },
+      {
+        "day": 7,
+        "title": "Cusco Exploration",
+        "description": "Visit Sacsayhuamán fortress, Q'enqo, and other nearby Inca sites."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Fly back to Lima for your international departure, taking with you memories of Peru's wonders."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Altitude sickness medication recommended",
+      "Not recommended for travelers with serious medical conditions",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "Multi-lingual guides available",
+      "Strenuous hiking involved",
+      "Pack layers for changing mountain weather"
+    ],
+    "overview": "Discover the wonders of Peru on this adventure tour featuring Machu Picchu and the Sacred Valley. With a maximum of 13 people, this small-group experience includes guided hikes through ancient Inca trails, exploration of Cusco's colonial architecture, and authentic cultural encounters with Andean communities. Enjoy breathtaking mountain scenery and learn about Inca civilization.",
+    "whats_included": [
+      "3-star hotel accommodations",
+      "Machu Picchu entrance fees",
+      "English-speaking guide",
+      "Train to Machu Picchu",
+      "Daily breakfast",
+      "Some traditional meals",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "African Safari Experience",
+    "slug": "african-safari-experience",
+    "price": "$2,800",
+    "duration": "10 Days / 9 Nights",
+    "day":1,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1503917988258-f87a78e3c995",
+      "https://images.unsplash.com/photo-1503917988258-f87a78e3c995",
+      "https://images.unsplash.com/photo-1503917988258-f87a78e3c995",
+      "https://images.unsplash.com/photo-1503917988258-f87a78e3c995",
+      "https://images.unsplash.com/photo-1503917988258-f87a78e3c995"
+    ],
+    "highlights": [
+      "Kruger National Park",
+      "Victoria Falls tour",
+      "Big Five wildlife viewing",
+      "Luxury safari lodges"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Johannesburg",
+        "description": "Arrive in Johannesburg and transfer to your hotel. Evening briefing about your safari adventure."
+      },
+      {
+        "day": 2,
+        "title": "Fly to Kruger",
+        "description": "Fly to Kruger National Park area and transfer to your luxury lodge. Afternoon game drive."
+      },
+      {
+        "day": 3,
+        "title": "Full Day Safari",
+        "description": "Morning and afternoon game drives searching for the Big Five (lion, leopard, rhino, elephant, buffalo)."
+      },
+      {
+        "day": 4,
+        "title": "Bush Walk",
+        "description": "Morning bush walk with armed rangers to learn tracking skills, afternoon game drive."
+      },
+      {
+        "day": 5,
+        "title": "Travel to Victoria Falls",
+        "description": "Fly to Victoria Falls and check into your hotel. Sunset cruise on the Zambezi River."
+      },
+      {
+        "day": 6,
+        "title": "Victoria Falls Tour",
+        "description": "Guided tour of the magnificent Victoria Falls and free time for optional activities."
+      },
+      {
+        "day": 7,
+        "title": "Chobe National Park",
+        "description": "Day trip to Chobe National Park in Botswana for river cruise and game drive."
+      },
+      {
+        "day": 8,
+        "title": "Free Day",
+        "description": "Free day for optional activities like helicopter flight over the falls or bungee jumping."
+      },
+      {
+        "day": 9,
+        "title": "Return to Johannesburg",
+        "description": "Fly back to Johannesburg for final night and farewell dinner."
+      },
+      {
+        "day": 10,
+        "title": "Departure",
+        "description": "Transfer to the airport for your international departure, taking with you unforgettable safari memories."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Neutral-colored clothing recommended for safaris",
+      "Not recommended for children under 12",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Malaria prophylaxis recommended",
+      "Binoculars and cameras highly recommended"
+    ],
+    "overview": "Experience the ultimate African safari adventure in Kruger National Park and witness the majestic Victoria Falls. With a maximum of 13 people, this small-group tour offers intimate wildlife encounters, luxury lodge accommodations, and expert-guided game drives to spot the Big Five. Enjoy breathtaking African sunsets and authentic cultural experiences.",
+    "whats_included": [
+      "Luxury safari lodge accommodations",
+      "All game drives",
+      "Professional safari guides",
+      "Victoria Falls tour",
+      "All meals during safari",
+      "All park fees",
+      "Domestic flights within itinerary"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Greek Island Odyssey",
+    "slug": "greek-island-odyssey",
+    "price": "$1,950",
+    "duration": "9 Days / 8 Nights",
+    "day":9,
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff",
+      "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff"
+    ],
+    "highlights": [
+      "Santorini sunset views",
+      "Mykonos beaches",
+      "Ancient ruins of Delos",
+      "Ferry transfers included"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Athens",
+        "description": "Arrive in Athens and transfer to your hotel. Evening walk through Plaka district."
+      },
+      {
+        "day": 2,
+        "title": "Athens Acropolis",
+        "description": "Visit the Acropolis, Ancient Agora, and Acropolis Museum."
+      },
+      {
+        "day": 3,
+        "title": "Ferry to Mykonos",
+        "description": "Ferry to Mykonos, check into your hotel, and explore Mykonos Town's charming alleys."
+      },
+      {
+        "day": 4,
+        "title": "Delos Excursion",
+        "description": "Boat trip to ancient Delos island, one of Greece's most important archaeological sites."
+      },
+      {
+        "day": 5,
+        "title": "Mykonos Beaches",
+        "description": "Day at leisure to enjoy Mykonos' famous beaches like Paradise or Super Paradise."
+      },
+      {
+        "day": 6,
+        "title": "Ferry to Santorini",
+        "description": "Ferry to Santorini and check into your cliffside hotel. Sunset in Oia."
+      },
+      {
+        "day": 7,
+        "title": "Santorini Exploration",
+        "description": "Visit Akrotiri archaeological site, Red Beach, and enjoy a wine tasting."
+      },
+      {
+        "day": 8,
+        "title": "Volcano Cruise",
+        "description": "Boat cruise to Santorini's volcanic islands with hot springs swimming."
+      },
+      {
+        "day": 9,
+        "title": "Departure",
+        "description": "Fly from Santorini to Athens for your international departure, taking with you memories of Greek island beauty."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Comfortable walking shoes recommended",
+      "Not wheelchair accessible",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Swimwear and sunscreen essential",
+      "Moderate walking on uneven surfaces"
+    ],
+    "overview": "Sail through the stunning Greek islands on this island-hopping odyssey. With a maximum of 13 people, this small-group tour takes you to the whitewashed villages of Santorini, the vibrant beaches of Mykonos, and the ancient ruins of Delos. Enjoy breathtaking sunsets, crystal-clear waters, and authentic Greek cuisine.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "All ferry transfers between islands",
+      "English-speaking guide",
+      "Entrance fees to archaeological sites",
+      "Daily breakfast",
+      "Some traditional Greek meals",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Costa Rican Rainforest Adventure",
+    "slug": "costa-rican-rainforest-adventure",
+    "price": "$1,650",
+    "duration": "7 Days / 6 Nights",
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e",
+      "https://images.unsplash.com/photo-1530755869861-20f8a1f7e9a3",
+      "https://images.unsplash.com/photo-1523480717984-24cba35ae1eb",
+      "https://images.unsplash.com/photo-1533106497176-45ae19e68ba2",
+      "https://images.unsplash.com/photo-1470115636492-6d2b56f9146d"
+    ],
+    "highlights": [
+      "Arenal Volcano",
+      "Monteverde Cloud Forest",
+      "Wildlife spotting",
+      "Eco-lodges"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in San José",
+        "description": "Arrive in San José and transfer to your eco-lodge. Evening orientation and welcome dinner."
+      },
+      {
+        "day": 2,
+        "title": "Poás Volcano & La Paz Waterfalls",
+        "description": "Visit the active Poás Volcano crater and explore La Paz Waterfall Gardens with wildlife exhibits."
+      },
+      {
+        "day": 3,
+        "title": "Arenal Volcano Region",
+        "description": "Travel to Arenal with stops at a coffee plantation. Afternoon hike near the volcano with hot springs in evening."
+      },
+      {
+        "day": 4,
+        "title": "Monteverde Cloud Forest",
+        "description": "Boat transfer across Lake Arenal to Monteverde. Afternoon cloud forest walk with night hike."
+      },
+      {
+        "day": 5,
+        "title": "Canopy Tour & Hanging Bridges",
+        "description": "Morning zipline canopy tour followed by hanging bridges walk through the cloud forest canopy."
+      },
+      {
+        "day": 6,
+        "title": "Manuel Antonio National Park",
+        "description": "Travel to Pacific coast for wildlife spotting in Manuel Antonio with beach time."
+      },
+      {
+        "day": 7,
+        "title": "Return to San José & Departure",
+        "description": "Morning at leisure before returning to San José for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Pack rain gear, insect repellent, and binoculars",
+      "Not recommended for travelers with mobility issues",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "Bilingual guides available (Spanish/English)",
+      "Moderate hiking involved",
+      "Eco-friendly practices encouraged"
+    ],
+    "overview": "Immerse yourself in Costa Rica's incredible biodiversity on this rainforest adventure. With a maximum of 13 people, this small-group tour takes you to the Arenal Volcano, Monteverde Cloud Forest, and pristine national parks. Stay in eco-lodges, spot exotic wildlife, and experience thrilling canopy tours in this tropical paradise.",
+    "whats_included": [
+      "Eco-lodge accommodations",
+      "All national park fees",
+      "Bilingual naturalist guide",
+      "Canopy tour experience",
+      "Daily breakfast",
+      "Some traditional meals",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Australian Outback Explorer",
+    "slug": "australian-outback-explorer",
+    "price": "$2,300",
+    "duration": "11 Days / 10 Nights",
+    "day":8,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1524820197278-540916411e20",
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e43d",
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+      "https://images.unsplash.com/photo-1502920514313-52581002a659",
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e43d"
+    ],
+    "highlights": [
+      "Uluru at sunset",
+      "Great Barrier Reef snorkeling",
+      "Sydney Opera House",
+      "Kangaroo Island"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Sydney",
+        "description": "Arrive in Sydney and transfer to your hotel. Evening orientation walk around Circular Quay."
+      },
+      {
+        "day": 2,
+        "title": "Sydney Highlights",
+        "description": "Visit the Opera House, Harbour Bridge, Bondi Beach, and take a harbor cruise."
+      },
+      {
+        "day": 3,
+        "title": "Fly to Uluru",
+        "description": "Fly to Ayers Rock and experience the sunset over Uluru with Sounds of Silence dinner."
+      },
+      {
+        "day": 4,
+        "title": "Uluru & Kata Tjuta",
+        "description": "Sunrise at Uluru followed by base walk. Afternoon visit to Kata Tjuta (The Olgas)."
+      },
+      {
+        "day": 5,
+        "title": "Fly to Cairns",
+        "description": "Fly to Cairns and transfer to your hotel. Evening at leisure."
+      },
+      {
+        "day": 6,
+        "title": "Great Barrier Reef",
+        "description": "Full day cruise to the Great Barrier Reef with snorkeling and optional diving."
+      },
+      {
+        "day": 7,
+        "title": "Daintree Rainforest",
+        "description": "Explore Daintree Rainforest and Cape Tribulation with river cruise."
+      },
+      {
+        "day": 8,
+        "title": "Fly to Adelaide",
+        "description": "Fly to Adelaide and transfer to your hotel. Evening at leisure."
+      },
+      {
+        "day": 9,
+        "title": "Kangaroo Island",
+        "description": "Full day tour of Kangaroo Island including Seal Bay and Remarkable Rocks."
+      },
+      {
+        "day": 10,
+        "title": "Barossa Valley",
+        "description": "Wine tasting tour in the Barossa Valley with visits to premium wineries."
+      },
+      {
+        "day": 11,
+        "title": "Departure",
+        "description": "Transfer to the airport for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Sturdy walking shoes and sun protection essential",
+      "Not recommended for travelers with limited mobility",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Long driving distances between locations",
+      "Seasonal weather variations"
+    ],
+    "overview": "Discover Australia's diverse landscapes on this comprehensive Outback adventure. With a maximum of 13 people, this small-group tour takes you from Sydney's iconic Opera House to the red center at Uluru, the Great Barrier Reef's underwater wonders, and Kangaroo Island's wildlife. Experience authentic Aussie culture and breathtaking natural wonders.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "All domestic flights within itinerary",
+      "Professional guide",
+      "Great Barrier Reef snorkeling equipment",
+      "Daily breakfast",
+      "Some lunches",
+      "All national park fees"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Scandinavian Northern Lights",
+    "slug": "scandinavian-northern-lights",
+    "price": "$2,500",
+    "duration": "8 Days / 7 Nights",
+    "day":6,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1518632617567-fe8df5d8b5d1",
+      "https://images.unsplash.com/photo-1518632617567-fe8df5d8b5d1",
+      "https://images.unsplash.com/photo-1518632617567-fe8df5d8b5d1",
+      "https://images.unsplash.com/photo-1518632617567-fe8df5d8b5d1",
+      "https://images.unsplash.com/photo-1518632617567-fe8df5d8b5d1"
+    ],
+    "highlights": [
+      "Tromsø aurora viewing",
+      "Dog sledding adventure",
+      "Ice hotel experience",
+      "Fjord cruise"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Oslo",
+        "description": "Arrive in Oslo and transfer to your hotel. Evening at leisure to explore the city."
+      },
+      {
+        "day": 2,
+        "title": "Fly to Tromsø",
+        "description": "Fly to Tromsø, the gateway to the Arctic. Evening Northern Lights chase."
+      },
+      {
+        "day": 3,
+        "title": "Arctic Activities",
+        "description": "Morning dog sledding experience. Afternoon at leisure. Evening Northern Lights photography tour."
+      },
+      {
+        "day": 4,
+        "title": "Fjord Cruise",
+        "description": "Scenic fjord cruise with wildlife spotting. Evening at leisure."
+      },
+      {
+        "day": 5,
+        "title": "Snowmobile Adventure",
+        "description": "Full day snowmobile adventure in the Arctic wilderness."
+      },
+      {
+        "day": 6,
+        "title": "Ice Domes Visit",
+        "description": "Visit the Tromsø Ice Domes with optional overnight in ice hotel."
+      },
+      {
+        "day": 7,
+        "title": "Return to Oslo",
+        "description": "Fly back to Oslo for final night and farewell dinner."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Transfer to the airport for your international departure."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Extreme cold weather gear required",
+      "Not recommended for travelers sensitive to cold",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Northern Lights sightings not guaranteed",
+      "Thermal clothing rentals available"
+    ],
+    "overview": "Chase the magical Northern Lights on this Arctic adventure in Scandinavia. With a maximum of 13 people, this small-group tour offers intimate experiences like dog sledding, fjord cruises, and stays in unique ice hotels. Based in Tromsø, Norway, you'll have multiple opportunities to witness the aurora borealis while enjoying authentic Scandinavian culture.",
+    "whats_included": [
+      "Unique accommodations including ice hotel",
+      "All winter activity equipment",
+      "Northern Lights photography workshop",
+      "Dog sledding experience",
+      "Daily breakfast",
+      "Some traditional meals",
+      "Thermal overalls for aurora viewing"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Moroccan Desert Trek",
+    "slug": "moroccan-desert-trek",
+    "price": "$1,350",
+    "duration": "6 Days / 5 Nights",
+    "day":5,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e"
+    ],
+    "highlights": [
+      "Sahara Desert camel ride",
+      "Marrakech souks",
+      "Atlas Mountains",
+      "Traditional riad stay"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Marrakech",
+        "description": "Arrive in Marrakech and transfer to your riad. Evening exploration of Jemaa el-Fnaa square."
+      },
+      {
+        "day": 2,
+        "title": "Marrakech Sightseeing",
+        "description": "Visit Bahia Palace, Saadian Tombs, and the Majorelle Garden. Afternoon souk shopping."
+      },
+      {
+        "day": 3,
+        "title": "Atlas Mountains & Ait Ben Haddou",
+        "description": "Cross the High Atlas Mountains to visit Ait Ben Haddou kasbah, a UNESCO World Heritage site."
+      },
+      {
+        "day": 4,
+        "title": "Sahara Desert",
+        "description": "Travel to Merzouga for camel trek into Erg Chebbi dunes. Overnight in luxury desert camp."
+      },
+      {
+        "day": 5,
+        "title": "Todra Gorge & Dades Valley",
+        "description": "Visit Todra Gorge and travel through the scenic Dades Valley with its kasbahs."
+      },
+      {
+        "day": 6,
+        "title": "Return to Marrakech & Departure",
+        "description": "Return to Marrakech via the Tizi n'Tichka pass. Transfer to airport for departure."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Modest dress recommended for conservative areas",
+      "Not recommended for travelers with back problems",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "Multi-lingual guides available",
+      "Desert temperatures vary greatly",
+      "Comfortable walking shoes essential"
+    ],
+    "overview": "Journey through Morocco's diverse landscapes on this desert adventure. With a maximum of 13 people, this small-group tour takes you from Marrakech's vibrant souks through the Atlas Mountains to the golden dunes of the Sahara. Experience authentic Berber culture, ride camels at sunset, and sleep under the stars in luxury desert camps.",
+    "whats_included": [
+      "Traditional riad and desert camp accommodations",
+      "Camel trekking experience",
+      "English-speaking guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Some traditional Moroccan meals",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Vietnam Heritage Tour",
+    "slug": "vietnam-heritage-tour",
+    "price": "$1,400",
+    "duration": "9 Days / 8 Nights",
+    "day":4,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1528127269322-539a9434c5c8",
+      "https://images.unsplash.com/photo-1528127269322-539a9434c5c8",
+      "https://images.unsplash.com/photo-1528127269322-539a9434c5c8",
+      "https://images.unsplash.com/photo-1528127269322-539a9434c5c8",
+      "https://images.unsplash.com/photo-1528127269322-539a9434c5c8"
+    ],
+    "highlights": [
+      "Halong Bay cruise",
+      "Hoi An ancient town",
+      "Mekong Delta",
+      "Cu Chi tunnels"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Hanoi",
+        "description": "Arrive in Hanoi and transfer to your hotel. Evening water puppet show and street food tour."
+      },
+      {
+        "day": 2,
+        "title": "Hanoi City Tour",
+        "description": "Visit Ho Chi Minh Mausoleum, Temple of Literature, and explore the Old Quarter."
+      },
+      {
+        "day": 3,
+        "title": "Halong Bay Cruise",
+        "description": "Travel to Halong Bay for overnight cruise among limestone karsts with kayaking and cave visits."
+      },
+      {
+        "day": 4,
+        "title": "Fly to Hoi An",
+        "description": "Return to Hanoi and fly to Da Nang. Transfer to Hoi An and explore the ancient town."
+      },
+      {
+        "day": 5,
+        "title": "Hoi An Exploration",
+        "description": "Bicycle tour of countryside, cooking class, and free time to explore Hoi An's lantern-lit streets."
+      },
+      {
+        "day": 6,
+        "title": "Fly to Ho Chi Minh City",
+        "description": "Fly to Ho Chi Minh City and visit War Remnants Museum and Ben Thanh Market."
+      },
+      {
+        "day": 7,
+        "title": "Cu Chi Tunnels & Mekong Delta",
+        "description": "Morning visit to Cu Chi Tunnels. Afternoon Mekong Delta tour with boat ride."
+      },
+      {
+        "day": 8,
+        "title": "Mekong Delta Homestay",
+        "description": "Experience rural life with homestay in Mekong Delta, including cycling and boat trips."
+      },
+      {
+        "day": 9,
+        "title": "Return & Departure",
+        "description": "Return to Ho Chi Minh City for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Lightweight clothing and comfortable shoes recommended",
+      "Not wheelchair accessible",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Humidity and rain possible",
+      "Street food tasting included"
+    ],
+    "overview": "Discover Vietnam's rich cultural heritage on this comprehensive tour from north to south. With a maximum of 13 people, this small-group experience includes an overnight cruise in Halong Bay, exploration of Hoi An's ancient town, the floating markets of the Mekong Delta, and the historic Cu Chi tunnels. Enjoy authentic Vietnamese cuisine and vibrant city life.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "Halong Bay overnight cruise",
+      "English-speaking guide",
+      "All entrance fees",
+      "Daily breakfast",
+      "Some authentic Vietnamese meals",
+      "All domestic flights within itinerary"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Canadian Rockies Expedition",
+    "slug": "canadian-rockies-expedition",
+    "price": "$2,200",
+    "duration": "10 Days / 9 Nights",
+    "day":3,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1508193638397-1c4234db14d8",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4",
+      "https://images.unsplash.com/photo-1506535995048-638aa1b62b77",
+      "https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd",
+      "https://images.unsplash.com/photo-1507272931001-fc06c17e4f43"
+    ],
+    "highlights": [
+      "Banff National Park",
+      "Lake Louise",
+      "Glacier skywalk",
+      "Wildlife spotting"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Calgary",
+        "description": "Arrive in Calgary and transfer to Banff. Evening orientation walk around town."
+      },
+      {
+        "day": 2,
+        "title": "Banff Exploration",
+        "description": "Visit Banff Gondola, Cave and Basin historic site, and Bow Falls."
+      },
+      {
+        "day": 3,
+        "title": "Lake Louise & Moraine Lake",
+        "description": "Full day exploring Lake Louise and Moraine Lake with optional canoeing."
+      },
+      {
+        "day": 4,
+        "title": "Icefields Parkway",
+        "description": "Scenic drive along Icefields Parkway with stops at Peyto Lake and Columbia Icefield."
+      },
+      {
+        "day": 5,
+        "title": "Glacier Skywalk",
+        "description": "Experience the Glacier Skywalk and Athabasca Glacier tour."
+      },
+      {
+        "day": 6,
+        "title": "Jasper National Park",
+        "description": "Explore Jasper including Maligne Canyon and Medicine Lake."
+      },
+      {
+        "day": 7,
+        "title": "Wildlife Tour",
+        "description": "Early morning wildlife spotting tour followed by free time in Jasper."
+      },
+      {
+        "day": 8,
+        "title": "Yoho National Park",
+        "description": "Visit Emerald Lake and Takakkaw Falls in Yoho National Park."
+      },
+      {
+        "day": 9,
+        "title": "Canmore & Return to Calgary",
+        "description": "Explore Canmore and return to Calgary for farewell dinner."
+      },
+      {
+        "day": 10,
+        "title": "Departure",
+        "description": "Transfer to Calgary airport for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Layered clothing recommended for changing mountain weather",
+      "Not recommended for travelers with mobility limitations",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Bear safety briefing included",
+      "Hiking poles available"
+    ],
+    "overview": "Explore the breathtaking Canadian Rockies on this wilderness expedition. With a maximum of 13 people, this small-group tour takes you to Banff and Jasper National Parks, the stunning Lake Louise, and the thrilling Glacier Skywalk. Enjoy scenic drives along the Icefields Parkway and opportunities to spot bears, elk, and other wildlife in their natural habitat.",
+    "whats_included": [
+      "Mountain lodge accommodations",
+      "All national park fees",
+      "Professional naturalist guide",
+      "Glacier Skywalk admission",
+      "Daily breakfast",
+      "Some lunches",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "New Zealand Adventure",
+    "slug": "new-zealand-adventure",
+    "price": "$2,600",
+    "duration": "12 Days / 11 Nights",
+    "day":5,
+    "difficulty": "Moderate",
+    "images": [
+      "https://images.unsplash.com/photo-1507699622108-4be3abd695ad",
+      "https://images.unsplash.com/photo-1507699633381-519e1c87b8f5",
+      "https://images.unsplash.com/photo-1507699577795-2c5c1b0b7b0b",
+      "https://images.unsplash.com/photo-1507699633381-519e1c87b8f5",
+      "https://images.unsplash.com/photo-1507699622108-4be3abd695ad"
+    ],
+    "highlights": [
+      "Milford Sound cruise",
+      "Queenstown activities",
+      "Waitomo glowworm caves",
+      "Hobbiton movie set"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Auckland",
+        "description": "Arrive in Auckland and transfer to your hotel. Evening orientation walk."
+      },
+      {
+        "day": 2,
+        "title": "Hobbiton & Rotorua",
+        "description": "Visit Hobbiton Movie Set then continue to Rotorua for Maori cultural experience."
+      },
+      {
+        "day": 3,
+        "title": "Geothermal Wonders",
+        "description": "Explore Rotorua's geothermal parks including Wai-O-Tapu and Te Puia."
+      },
+      {
+        "day": 4,
+        "title": "Waitomo Caves",
+        "description": "Visit Waitomo Glowworm Caves before traveling to Taupo."
+      },
+      {
+        "day": 5,
+        "title": "Tongariro Crossing",
+        "description": "Optional hike on Tongariro Alpine Crossing or relax in Taupo."
+      },
+      {
+        "day": 6,
+        "title": "Wellington",
+        "description": "Travel to Wellington with visit to Te Papa Museum."
+      },
+      {
+        "day": 7,
+        "title": "Fly to Queenstown",
+        "description": "Fly to Queenstown and enjoy free time in the adventure capital."
+      },
+      {
+        "day": 8,
+        "title": "Milford Sound",
+        "description": "Full day excursion to Milford Sound with nature cruise."
+      },
+      {
+        "day": 9,
+        "title": "Adventure Activities",
+        "description": "Choose from bungee jumping, jet boating, or wine tours."
+      },
+      {
+        "day": 10,
+        "title": "Wanaka & Glaciers",
+        "description": "Travel to Franz Josef via Wanaka with glacier viewing."
+      },
+      {
+        "day": 11,
+        "title": "Christchurch",
+        "description": "Travel to Christchurch via Arthur's Pass."
+      },
+      {
+        "day": 12,
+        "title": "Departure",
+        "description": "Transfer to Christchurch airport for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Adventure clothing and sturdy shoes recommended",
+      "Not recommended for travelers with fear of heights",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Optional adventure activities available",
+      "Variable weather conditions"
+    ],
+    "overview": "Experience New Zealand's stunning landscapes and adventure activities on this comprehensive tour. With a maximum of 13 people, this small-group journey takes you from the glowworm caves of Waitomo to the adventure capital Queenstown, the majestic Milford Sound, and the Hobbiton movie set. Enjoy thrilling activities and breathtaking scenery throughout both islands.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "Milford Sound nature cruise",
+      "Professional adventure guide",
+      "Hobbiton movie set tour",
+      "Daily breakfast",
+      "Some lunches",
+      "All domestic flights within itinerary"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Turkish Cultural Journey",
+    "slug": "turkish-cultural-journey",
+    "price": "$1,700",
+    "duration": "8 Days / 7 Nights",
+    "day":7,
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200",
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200",
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200",
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200",
+      "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200"
+    ],
+    "highlights": [
+      "Cappadocia hot air balloon",
+      "Hagia Sophia",
+      "Pamukkale thermal pools",
+      "Bosphorus cruise"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Istanbul",
+        "description": "Arrive in Istanbul and transfer to your hotel. Evening Bosphorus cruise."
+      },
+      {
+        "day": 2,
+        "title": "Istanbul Highlights",
+        "description": "Visit Hagia Sophia, Blue Mosque, Topkapi Palace, and Grand Bazaar."
+      },
+      {
+        "day": 3,
+        "title": "Fly to Cappadocia",
+        "description": "Fly to Cappadocia and explore Goreme Open Air Museum."
+      },
+      {
+        "day": 4,
+        "title": "Hot Air Balloon & Underground City",
+        "description": "Optional hot air balloon ride at sunrise. Visit Derinkuyu Underground City."
+      },
+      {
+        "day": 5,
+        "title": "Pamukkale",
+        "description": "Travel to Pamukkale and visit the thermal pools and Hierapolis ruins."
+      },
+      {
+        "day": 6,
+        "title": "Ephesus",
+        "description": "Explore Ephesus ancient city and House of Virgin Mary."
+      },
+      {
+        "day": 7,
+        "title": "Return to Istanbul",
+        "description": "Fly back to Istanbul for final shopping and sightseeing."
+      },
+      {
+        "day": 8,
+        "title": "Departure",
+        "description": "Transfer to Istanbul airport for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Modest dress required for mosques (headscarves provided)",
+      "Not recommended for travelers with mobility issues",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Hot air balloon ride weather-dependent",
+      "Comfortable walking shoes essential"
+    ],
+    "overview": "Discover Turkey's rich cultural heritage on this journey through iconic landmarks. With a maximum of 13 people, this small-group tour includes Istanbul's Hagia Sophia, Cappadocia's fairy chimneys and hot air balloons, the ancient ruins of Ephesus, and Pamukkale's thermal pools. Enjoy authentic Turkish cuisine and vibrant bazaars throughout your journey.",
+    "whats_included": [
+      "4-star hotel accommodations",
+      "Domestic flights within itinerary",
+      "Professional guide",
+      "Hot air balloon ride in Cappadocia",
+      "Daily breakfast",
+      "Some traditional Turkish meals",
+      "All entrance fees"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Patagonian Wilderness",
+    "slug": "patagonian-wilderness",
+    "price": "$2,700",
+    "duration": "14 Days / 13 Nights",
+    "day":14,
+    "difficulty": "Challenging",
+    "images": [
+      "https://images.unsplash.com/photo-1516690561739-9bb48e60f8f9",
+      "https://images.unsplash.com/photo-1516690561739-9bb48e60f8f9",
+      "https://images.unsplash.com/photo-1516690561739-9bb48e60f8f9",
+      "https://images.unsplash.com/photo-1516690561739-9bb48e60f8f9",
+      "https://images.unsplash.com/photo-1516690561739-9bb48e60f8f9"
+    ],
+    "highlights": [
+      "Torres del Paine trek",
+      "Perito Moreno Glacier",
+      "Fitz Roy mountain",
+      "Penguin colonies"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Buenos Aires",
+        "description": "Arrive in Buenos Aires and transfer to your hotel. Evening tango show."
+      },
+      {
+        "day": 2,
+        "title": "Fly to El Calafate",
+        "description": "Fly to El Calafate and transfer to your hotel. Afternoon at leisure."
+      },
+      {
+        "day": 3,
+        "title": "Perito Moreno Glacier",
+        "description": "Full day visit to Perito Moreno Glacier with optional ice trekking."
+      },
+      {
+        "day": 4,
+        "title": "Travel to El Chaltén",
+        "description": "Travel to El Chaltén with stops at scenic viewpoints."
+      },
+      {
+        "day": 5,
+        "title": "Fitz Roy Trek",
+        "description": "Full day trek to Laguna de los Tres for Fitz Roy views."
+      },
+      {
+        "day": 6,
+        "title": "Cerro Torre Trek",
+        "description": "Trek to Laguna Torre for Cerro Torre views."
+      },
+      {
+        "day": 7,
+        "title": "Return to El Calafate",
+        "description": "Return to El Calafate with afternoon at leisure."
+      },
+      {
+        "day": 8,
+        "title": "Enter Torres del Paine",
+        "description": "Cross into Chile and enter Torres del Paine National Park."
+      },
+      {
+        "day": 9,
+        "title": "Grey Glacier Trek",
+        "description": "Trek to Grey Glacier viewpoint."
+      },
+      {
+        "day": 10,
+        "title": "French Valley",
+        "description": "Hike into the spectacular French Valley."
+      },
+      {
+        "day": 11,
+        "title": "Base of the Towers",
+        "description": "Challenging hike to the base of the iconic granite towers."
+      },
+      {
+        "day": 12,
+        "title": "Penguin Colony",
+        "description": "Visit Magdalena Island penguin colony."
+      },
+      {
+        "day": 13,
+        "title": "Return to Buenos Aires",
+        "description": "Fly back to Buenos Aires for farewell dinner."
+      },
+      {
+        "day": 14,
+        "title": "Departure",
+        "description": "Transfer to airport for your international departure."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Sturdy hiking boots and layered clothing essential",
+      "Not recommended for novice hikers",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English/Spanish-speaking guides",
+      "Variable and extreme weather conditions",
+      "Physical fitness required"
+    ],
+    "overview": "Experience the raw beauty of Patagonia on this wilderness adventure. With a maximum of 13 people, this small-group tour takes you to Torres del Paine National Park, the breathtaking Perito Moreno Glacier, Mount Fitz Roy, and penguin colonies. Enjoy challenging hikes through stunning landscapes and comfortable lodges after each day's adventure.",
+    "whats_included": [
+      "Lodge and hotel accommodations",
+      "All national park fees",
+      "Professional hiking guides",
+      "Glacier trekking equipment",
+      "Daily breakfast",
+      "Box lunches for hikes",
+      "All ground transportation"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Balinese Retreat",
+    "slug": "balinese-retreat",
+    "price": "$1,550",
+    "duration": "7 Days / 6 Nights",
+    "day":8,
+    "difficulty": "Easy",
+    "images": [
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e",
+      "https://images.unsplash.com/photo-1518544866330-95a2bfb3ea9e"
+    ],
+    "highlights": [
+      "Ubud cultural center",
+      "Tegalalang rice terraces",
+      "Beachfront villa",
+      "Traditional Balinese massage"
+    ],
+    "what_to_expect": [
+      {
+        "day": 1,
+        "title": "Arrival in Bali",
+        "description": "Arrive in Bali and transfer to your beachfront villa. Welcome massage and orientation."
+      },
+      {
+        "day": 2,
+        "title": "Ubud Exploration",
+        "description": "Visit Ubud Palace, Monkey Forest, and Tegalalang Rice Terraces."
+      },
+      {
+        "day": 3,
+        "title": "Water Temple & Cooking Class",
+        "description": "Visit Tirta Empul water temple and participate in Balinese cooking class."
+      },
+      {
+        "day": 4,
+        "title": "Beach Day",
+        "description": "Day at leisure to enjoy your villa's beachfront and spa facilities."
+      },
+      {
+        "day": 5,
+        "title": "Snorkeling Trip",
+        "description": "Day trip to Nusa Lembongan for snorkeling and beach time."
+      },
+      {
+        "day": 6,
+        "title": "Yoga & Spa Day",
+        "description": "Morning yoga session followed by spa treatments and relaxation."
+      },
+      {
+        "day": 7,
+        "title": "Departure",
+        "description": "Transfer to Denpasar airport for your departure flight."
+      }
+    ],
+    "cancellation_policy": [
+      "For a full refund, you must cancel at least 24 hours before the experience's start time.",
+      "If you cancel less than 24 hours before the experience's start time, the amount you paid will not be refunded.",
+      "Any changes made less than 24 hours before the experience's start time will not be accepted.",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "This experience requires good weather. If it's canceled due to poor weather, you'll be offered a different date or a full refund.",
+      "This experience requires a minimum number of travelers. If it's canceled because the minimum isn't met, you'll be offered a different date/experience or a full refund."
+    ],
+    "additional_information": [
+      "Confirmation will be received at time of booking",
+      "Light clothing and swimwear recommended",
+      "Not recommended for travelers seeking nightlife",
+      "The tour starts at 5:30am but the pickup times will be between 4am and 5:30am",
+      "English-speaking guides",
+      "Temple visits require sarong (provided)",
+      "Yoga mats provided"
+    ],
+    "overview": "Rejuvenate your mind and body on this Balinese wellness retreat. With a maximum of 13 people, this small-group experience combines cultural immersion in Ubud with relaxation at a beachfront villa. Enjoy daily yoga sessions, visits to Tegalalang rice terraces, traditional Balinese massages, and authentic cuisine in this tropical paradise.",
+    "whats_included": [
+      "Luxury villa accommodations",
+      "Daily yoga sessions",
+      "Traditional Balinese massage",
+      "All cultural performances",
+      "Daily breakfast",
+      "Some healthy meals",
+      "All ground transportation"
+    ]
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1",
+    "name": "Queen Room",
+    "type": "Single",
+    "images": [
+      "../queen1.png",
+      "../queen2.png"
+    ],
+    "rate": "280",
+    "area": "25",
+    "guest": "2",
+    "slug": "queen-room",
+    "bed_size": "1 Queen",
+    "description": "Comfortable and affordable accommodation with a queen bed.",
+    "amenities": [
+      "Queen size bed",
+      "32 Inch TV",
+      "Work desk",
+      "Free WiFi",
+      "Coffee/tea maker",
+      "Daily housekeeping"
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Honeymoon Suite",
+    "type": "Double",
+    "images": [
+      "../honeymoon1.png",
+      "../honeymoon2.png"
+    ],
+    "rate": "490",
+    "area": "55",
+    "guest": "2",
+    "slug": "honeymoon-suite",
+    "bed_size": "1 King",
+    "description": "Romantic suite specially designed for newlyweds.",
+    "amenities": [
+      "Four-poster king bed",
+      "Champagne on arrival",
+      "Rose petal decoration",
+      "Couples massage package",
+      "Private jacuzzi",
+      "Romantic dinner option"
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Family Room with Balcony",
+    "type": "Family",
+    "images": [
+     "../family1.png",
+     "../family2.png"
+
+    ],
+    "rate": "450",
+    "area": "45",
+    "guest": "4",
+    "slug": "family-room-with-balcony",
+    "bed_size": "2 Queens",
+    "description": "Perfect for families with children, featuring a private balcony.",
+    "amenities": [
+      "Two queen beds",
+      "Private balcony",
+      "Baby cot available",
+      "Children's TV channels",
+      "Board games",
+      "Child-proofing available"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Deluxe Double Room with Balcony",
+    "type": "Double",
+    "images": [
+      "../delexue1.png",
+       "../delexue2.png"
+    ],
+    "rate": "380",
+    "area": "35",
+    "guest": "2",
+    "slug": "deluxe-double-room-with-balcony",
+    "bed_size": "1 King",
+    "description": "This deluxe double room features modern amenities, comfortable furnishings and a private balcony.",
+    "amenities": [
+      "42 Inch flat screen TV",
+      "Private balcony",
+      "Mini-refrigerator",
+      "Breakfast",
+      "Complimentary bottled water",
+      "Free WiFi",
+      "Work desk"
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Deluxe Single Room with Balcony",
+    "type": "Single",
+    "images": [
+     "../single1.png",
+     "../single2.png"
+    ],
+    "rate": "320",
+    "area": "30",
+    "guest": "1",
+    "slug": "deluxe-single-room-with-balcony",
+    "bed_size": "1 Queen",
+    "description": "Deluxe single room with private balcony and premium amenities.",
+    "amenities": [
+      "Queen size bed",
+      "Private balcony",
+      "32 Inch TV",
+      "Work desk",
+      "Free WiFi",
+      "Coffee/tea maker"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Junior Suite with Balcony",
+    "type": "Double",
+    "images": [
+      "../junior1.png",
+      "../junior2.png"
+    ],
+    "rate": "420",
+    "area": "45",
+    "guest": "2",
+    "slug": "junior-suite-with-balcony",
+    "bed_size": "1 King",
+    "description": "Spacious junior suite with separate seating area and private balcony.",
+    "amenities": [
+      "King size bed",
+      "Private balcony",
+      "Separate seating area",
+      "Mini-bar",
+      "Premium toiletries",
+      "Nespresso machine"
+    ]
+  }
+]
