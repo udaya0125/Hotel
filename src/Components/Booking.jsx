@@ -20,18 +20,27 @@ const Booking = () => {
 
     // Validation
     if (!checkOut) {
-      toast.error("Please select check-out date", { position: "top-center", autoClose: 3000 });
+      toast.error("Please select check-out date", {
+        position: "top-center",
+        autoClose: 3000,
+      });
       return;
     }
 
     if (!guests) {
-      toast.error("Please select number of guests", { position: "top-center", autoClose: 3000 });
+      toast.error("Please select number of guests", {
+        position: "top-center",
+        autoClose: 3000,
+      });
       return;
     }
 
     console.log({ checkIn, checkOut, guests });
 
-    toast.success("Booked successfully!", { position: "top-center", autoClose: 3000 });
+    toast.success("Booked successfully!", {
+      position: "top-center",
+      autoClose: 3000,
+    });
 
     // Reset form
     setCheckIn(new Date());
@@ -42,8 +51,7 @@ const Booking = () => {
   return (
     <div
       id="booking"
-      className="-mx-5 md:-mx-10 md:h-[550px] h-auto bg-[#292929]"
-    >
+      className="-mx-5 md:-mx-10 md:h-[550px] h-auto bg-[#292929]">
       <ToastContainer />
       <div className="flex justify-center h-full flex-col space-y-10 text-white items-center">
         <h2 className="text-white text-4xl md:text-7xl text-center">
@@ -51,8 +59,7 @@ const Booking = () => {
         </h2>
         <form
           onSubmit={handleSubmit}
-          className="flex flex-col md:flex-row gap-10 md:gap-30 mt-6 w-full justify-center"
-        >
+          className="flex flex-col md:flex-row gap-10 md:gap-30 mt-6 w-full justify-center">
           {/* Check-in */}
           <div className="flex flex-col">
             <label htmlFor="checkin" className="text-2xl mb-1">
@@ -167,8 +174,7 @@ const Booking = () => {
           <div className="md:hidden">
             <button
               type="submit"
-              className="mt-6 px-8 py-3 text-2xl bg-gradient-to-r from-orange-600 to-orange-400 hover:from-orange-500 hover:to-orange-300 shadow-2xl transition-all font-semibold inline-flex items-center gap-2 rounded-2xl"
-            >
+              className="mt-6 px-8 py-3 text-2xl bg-gradient-to-r from-orange-600 to-orange-400 hover:from-orange-500 hover:to-orange-300 shadow-2xl transition-all font-semibold inline-flex items-center gap-2 rounded-2xl">
               Book Now
               <MoveRight size={30} className="md:h-11" />
             </button>
@@ -177,10 +183,9 @@ const Booking = () => {
 
         {/* Submit button for desktop */}
         <button
-          type="button" 
+          type="button"
           onClick={handleSubmit}
-          className="hidden md:inline-flex shrink-0 px-8 py-3 text-2xl md:text-4xl bg-gradient-to-r from-orange-600 to-orange-400 hover:from-orange-500 hover:to-orange-300 shadow-2xl transition-all font-semibold items-center gap-2 rounded-2xl"
-        >
+          className="hidden md:inline-flex shrink-0 px-8 py-3 text-2xl md:text-4xl bg-gradient-to-r from-orange-600 to-orange-400 hover:from-orange-500 hover:to-orange-300 shadow-2xl transition-all font-semibold items-center gap-2 rounded-2xl">
           Book Now
           <MoveRight size={30} className="md:h-11" />
         </button>
